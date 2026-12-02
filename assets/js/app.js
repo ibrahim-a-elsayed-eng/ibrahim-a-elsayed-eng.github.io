@@ -167,27 +167,6 @@ error_count="$(grep -c 'level=ERROR' <<<"$recent_log" || true)"`,
     github: 'https://github.com/ibrahim-a-elsayed-eng/ibrahim-a-elsayed-eng.github.io',
     nextwork: 'https://nextwork.ai/portfolio/hemaa',
     nextworkLabel: 'NextWork Portfolio ↗'
-  },
-  stackpulse: {
-    group: 'Cloud Automation & Hosting',
-    title: 'StackPulse AI — Multi-Agent Python Automation Pipeline',
-    diagram: './assets/diagrams/stackpulse_ai_architecture.svg',
-    problem: 'End-to-end content/media workflows often break silently without strict data contracts, duplicate guards, and human review gates before publishing.',
-    solution: 'Built a 4-agent Python 3.12 pipeline (Product Hunt RSS -> Gemini Research -> Script -> Edge-TTS/Playwright/Faster-Whisper/FFmpeg -> YouTube Unlisted + Telegram HITL preview) backed by SQLite deduplication and 115+ pytest tests.',
-    adr: 'Enforced privacy_status="unlisted" in Pydantic contracts and routed previews through Telegram HITL before manual publishing; selected this real workload as the upcoming Docker + GitHub Actions DevSecOps target (Flagships #3 & #4).',
-    troubleshooting: 'Mitigated Cloudflare/bot challenges via automated screenshot challenge detection and fallback providers, and pinned av>=12,<15 dependencies cleanly in Python 3.12.',
-    highlights: [
-      'Strict Pydantic v2 schemas across all 4 agents + SQLite uniqueness constraint.',
-      '115+ automated pytest checks covering offline, mock, and contract edge cases.',
-      'Target workload for Phase 6–7 (Docker, GitHub Actions OIDC, Trivy/Checkov, CloudWatch).'
-    ],
-    snippet: `# StackPulse AI Offline Verification Command
-.\\.venv\\Scripts\\python.exe -m pytest -v   # 115+ automated tests
-.\\.venv\\Scripts\\python.exe orchestrator.py --step all --mock --offline --dry-run
-# Upcoming Roadmap Target: Docker Compose + GitHub Actions CI/CD + AWS Cloud Capstone`,
-    github: 'https://github.com/ibrahim-a-elsayed-eng',
-    nextwork: 'https://www.youtube.com/@StackPulseAITools',
-    nextworkLabel: 'Channel (@StackPulseAITools) ↗'
   }
 };
 

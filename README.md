@@ -19,7 +19,7 @@
 - **Portfolio Synchronization:** Project taxonomy mirrors the 4 groups maintained across [NextWork](https://nextwork.ai/portfolio/hemaa), [GitHub Profile](https://github.com/ibrahim-a-elsayed-eng), and [LinkedIn](https://www.linkedin.com/in/ibrahim-ahmed-elsayed-eng):
   1. **AWS VPC Networking** (`2/9` Series -> Flagship #1 Terraform Target)
   2. **AWS Security & IAM** (ABAC EC2 isolation & Root/CloudTrail/Budget baseline)
-  3. **Cloud Automation & Hosting** (Private SSH-tunneled `n8n` on EC2, S3 -> GitHub Pages migration, `StackPulse AI` multi-agent pipeline)
+  3. **Cloud Automation & Hosting** (Private SSH-tunneled `n8n` on EC2, S3 -> GitHub Pages migration)
   4. **Linux & DevOps Foundations** (`7/7` Ubuntu WSL2 administration & `systemd` hardening labs)
 
 ---
