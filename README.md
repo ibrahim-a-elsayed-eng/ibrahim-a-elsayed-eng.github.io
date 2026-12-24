@@ -5,7 +5,7 @@
 [![Live Portfolio](https://img.shields.io/badge/Live%20Site-ibrahim--a--elsayed--eng.github.io-FF9900?style=for-the-badge&logo=githubpages&logoColor=white)](https://ibrahim-a-elsayed-eng.github.io/)
 [![GitHub Profile](./assets/badges/github-profile.svg)](https://github.com/ibrahim-a-elsayed-eng)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ibrahim-ahmed-elsayed-eng)
-[![NextWork](https://img.shields.io/badge/NextWork-12%2B%20Labs-10B981?style=for-the-badge)](https://nextwork.ai/portfolio/hemaa)
+[![NextWork](https://img.shields.io/badge/NextWork-14%2B%20Labs-10B981?style=for-the-badge)](https://nextwork.ai/portfolio/hemaa)
 
 **Production-oriented Cloud & DevOps portfolio showcasing AWS networking, IAM least-privilege guardrails, Linux server hardening, automation pipelines, and `$0.00` teardown discipline — consolidated with its original Amazon S3 static hosting lab history.**
 
