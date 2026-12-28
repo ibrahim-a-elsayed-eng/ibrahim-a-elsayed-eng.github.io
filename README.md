@@ -20,7 +20,7 @@
   1. **AWS VPC Networking** (`2/9` Series -> Flagship #1 Terraform Target)
   2. **AWS Security & IAM** (ABAC EC2 isolation & Root/CloudTrail/Budget baseline)
   3. **Cloud Automation & Hosting** (Private SSH-tunneled `n8n` on EC2, S3 -> GitHub Pages migration)
-  4. **Linux & DevOps Foundations** (`7/7` Ubuntu WSL2 administration & `systemd` hardening labs)
+  4. **Linux & DevOps Foundations** (`8/8` Ubuntu WSL2 administration, `systemd` hardening & Uptime/SSL monitoring labs)
 
 ---
 

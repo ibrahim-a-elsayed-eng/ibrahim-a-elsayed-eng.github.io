@@ -126,15 +126,15 @@ const CASE_STUDIES = {
   },
   linux: {
     group: 'Linux & DevOps Foundations',
-    title: 'Linux & DevOps Engineering Journey (7/7 Labs)',
-    diagram: './assets/diagrams/linux_devops_7labs_architecture.jpg',
-    problem: 'Cloud deployments fail quickly without solid command-line fluency, permission control, process troubleshooting, and fail-fast Bash scripts.',
-    solution: 'Completed 7 progressive Ubuntu WSL2 labs from filesystem & DAC permissions (chmod/chown) to network socket triage (ss/curl), cron/logrotate automation, and systemd service sandboxing.',
-    adr: 'Hardened log-monitor.service under an unprivileged log-monitor user with NoNewPrivileges=yes, ProtectSystem=strict, PrivateTmp=yes, PrivateDevices=yes, and UMask=0027.',
-    troubleshooting: 'Cron and systemd units fail silently on relative paths or missing directories; enforced set -euo pipefail, bash -n syntax dry-runs, absolute paths, and ConditionPathExists.',
+    title: 'Linux & DevOps Engineering Journey (8/8 Labs)',
+    diagram: './assets/diagrams/linux_devops_8labs_architecture.jpg',
+    problem: 'Cloud deployments fail quickly without solid command-line fluency, permission control, process troubleshooting, fail-fast Bash scripts, and external uptime/TLS alerting.',
+    solution: 'Completed 8 progressive Ubuntu WSL2 labs from filesystem & DAC permissions (chmod/chown) to network socket triage (ss/curl), cron/logrotate automation, systemd service sandboxing, and an external Uptime/SSL monitor with state-aware Telegram alerts.',
+    adr: 'Hardened log-monitor.service under an unprivileged log-monitor user (UMask=0027, ProtectSystem=strict), and updated monitor.sh (Project 08) to persist state/ files only after notification delivery succeeds so transient network errors retry on the next run.',
+    troubleshooting: 'Cron/systemd fail silently on relative paths, blank lines in domain lists broke curl unless skipped ([ -z "$SITE" ] && continue), and adding curl -4 hardened Telegram API calls inside WSL2.',
     highlights: [
-      '7 modular sub-projects with dedicated READMEs, scripts, and CLI cheatsheet.',
-      'Practiced SSH hardening + UFW firewall rules + journalctl service debugging.',
+      '8 modular sub-projects with dedicated READMEs, scripts, and CLI cheatsheet.',
+      'Project 08 verifies live HTTP status, openssl TLS expiry days, chmod 600 .env hygiene, and deduplicated Telegram alerting.',
       'Executed 100% locally on Ubuntu WSL2 ($0.00 cloud spend).'
     ],
     snippet: `#!/usr/bin/env bash
