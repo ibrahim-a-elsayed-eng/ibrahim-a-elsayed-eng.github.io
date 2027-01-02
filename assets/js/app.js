@@ -144,8 +144,8 @@ recent_log="$(tail -n "$window_lines" "$source_log")"
 warning_count="$(grep -c 'level=WARN' <<<"$recent_log" || true)"
 error_count="$(grep -c 'level=ERROR' <<<"$recent_log" || true)"`,
     github: 'https://github.com/ibrahim-a-elsayed-eng/linux-basics-project',
-    nextwork: 'https://nextwork.ai/portfolio/hemaa',
-    nextworkLabel: 'NextWork Portfolio ↗'
+    nextwork: 'https://nextwork.ai/portfolio/hemaa/learnlists/fafe8be2-ef01-4a44-b04c-0c2c56b52b82',
+    nextworkLabel: 'NextWork Linux Learnlist ↗'
   },
   s3pages: {
     group: 'Cloud Automation & Hosting',
